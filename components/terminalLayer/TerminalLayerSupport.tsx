@@ -328,7 +328,7 @@ export const buildAITerminalSessionInfo = (
     sessionId: session?.id || '',
     hostId: session?.hostId || '',
     hostname: host?.hostname || session?.hostname || '',
-    label: host?.label || session?.hostLabel || '',
+    label: session?.customName || host?.label || session?.hostLabel || '',
     os: host?.os || (isLocalSession ? localOs : undefined),
     username: host?.username || session?.username,
     protocol,
